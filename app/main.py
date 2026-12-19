@@ -23,7 +23,7 @@ from prometheus_client import CONTENT_TYPE_LATEST, Counter, generate_latest
 # conférence avant de faire « git push ».
 # ---------------------------------------------------------------------------
 APP_VERSION = "1.0.0"
-MESSAGE = "Bienvenue au Meetup DevOps & IA de l'UMMTO !"
+MESSAGE = "Bienvenue au Meetup DevOps & IA de Ilman!"
 
 REQUESTS = Counter(
     "meetup_http_requests_total",
