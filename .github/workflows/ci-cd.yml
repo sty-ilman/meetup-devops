@@ -51,5 +51,5 @@ jobs:
     - uses: docker/build-push-action@v6
       with:
         push: true
-        tags: ${{ vars.DOCKERHUB_USERNAME }}/meetup-app:1.0.1 # deux tags : :<sha du commit> et :latest
+        tags: ${{ vars.DOCKERHUB_USERNAME }}/meetup-app:1.2.0 # deux tags : :<sha du commit> et :latest
 
