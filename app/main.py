@@ -22,8 +22,8 @@ from prometheus_client import CONTENT_TYPE_LATEST, Counter, generate_latest
 # DÉMO : c'est cette ligne (et le message) que l'on modifie pendant la
 # conférence avant de faire « git push ».
 # ---------------------------------------------------------------------------
-APP_VERSION = "1.0.0"
-MESSAGE = "Bienvenue au Meetup DevOps & IA de Ilman!"
+APP_VERSION = "1.2.0"
+MESSAGE = "Bienvenue au Meetup DevOps & IA"
 
 REQUESTS = Counter(
     "meetup_http_requests_total",
@@ -65,7 +65,7 @@ PAGE = """<!doctype html>
 
 def _redis_client():
     """Retourne un client Redis si REDIS_HOST est défini, sinon None."""
-    host = os.getenv("REDIS_HOST")
+    host = os.getenv("REDIS_HOST", "10.244.0.10")
     if not host:
         return None
     return redis.Redis(
